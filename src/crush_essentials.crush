@@ -1,0 +1,21 @@
+// crush-essentials: meta-package. It has no logic of its own; importing it pulls in every member.
+import bytes
+import codec
+import csv
+import glob
+import graph
+import lexer
+import log
+import schema
+import semver
+import table
+import template
+import toml
+import kaal
+import diff
+import cron
+import config
+
+pub fn members() {
+    return ["bytes", "codec", "csv", "glob", "graph", "lexer", "log", "schema", "semver", "table", "template", "toml", "kaal", "diff", "cron", "config"]
+}
