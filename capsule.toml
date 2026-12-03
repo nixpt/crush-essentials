@@ -12,64 +12,80 @@ optional = []
 
 [[dependencies]]
 name = "bytes"
-path = "../bytes-crush"
+git  = "https://github.com/nixpt/bytes-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "codec"
-path = "../codec-crush"
+git  = "https://github.com/nixpt/codec-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "csv"
-path = "../csv-crush"
+git  = "https://github.com/nixpt/csv-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "glob"
-path = "../glob-crush"
+git  = "https://github.com/nixpt/glob-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "graph"
-path = "../graph-crush"
+git  = "https://github.com/nixpt/graph-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "lexer"
-path = "../lexer-crush"
+git  = "https://github.com/nixpt/lexer-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "log"
-path = "../log-crush"
+git  = "https://github.com/nixpt/log-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "schema"
-path = "../schema-crush"
+git  = "https://github.com/nixpt/schema-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "semver"
-path = "../semver-crush"
+git  = "https://github.com/nixpt/semver-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "table"
-path = "../table-crush"
+git  = "https://github.com/nixpt/table-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "template"
-path = "../template-crush"
+git  = "https://github.com/nixpt/template-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "toml"
-path = "../toml-crush"
+git  = "https://github.com/nixpt/toml-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "kaal"
-path = "../kaal-crush"
+git  = "https://github.com/nixpt/kaal-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "diff"
-path = "../diff-crush"
+git  = "https://github.com/nixpt/diff-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "cron"
-path = "../cron-crush"
+git  = "https://github.com/nixpt/cron-crush"
+tag  = "v0.1.0"
 
 [[dependencies]]
 name = "config"
-path = "../config-crush"
+git  = "https://github.com/nixpt/config-crush"
+tag  = "v0.1.0"
