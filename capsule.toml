@@ -1,13 +1,13 @@
 [capsule]
 name        = "crush-essentials"
-version     = "0.1.1"
-description = "Meta-package: the grant-free pure-Crush libraries (bytes codec csv glob graph lexer log schema semver table template toml kaal diff cron config). Depend on this to get all of them."
+version     = "0.1.2"
+description = "Meta-package: the pure-Crush libraries (grant-free except log, which needs io.print) (bytes codec csv glob graph lexer log schema semver table template toml kaal diff cron config). Depend on this to get all of them."
 entry       = "src/crush_essentials.crush"
 language    = "crush"
 category    = "library"
 
 [capabilities]
-required = []
+required = ["io.print"]
 optional = []
 
 [[dependencies]]

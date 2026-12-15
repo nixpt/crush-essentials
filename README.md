@@ -1,7 +1,7 @@
 # crush-essentials
 
 Meta-package (like Debian's build-essential): one capsule that names a set of libraries.
-Members: the 16 grant-free libraries: bytes, codec, csv, glob, graph, lexer, log, schema, semver, table, template, toml, kaal, diff, cron, config.
+Members: the 16 libraries (all grant-free except log, which needs `io.print`): bytes, codec, csv, glob, graph, lexer, log, schema, semver, table, template, toml, kaal, diff, cron, config.
 
 Its `capsule.toml` lists them as `[[dependencies]]` and its entry imports each, so
 `crush-pkg check` here compiles all of them together (zero capabilities for essentials).
